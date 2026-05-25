@@ -1,8 +1,8 @@
 # My First Repo
 
-Welcom to my first GitHub repository!
+Welcome to my first GitHub repository!
 
-This is a practise project to learn how to use Git and GitHub.
+This is a practice project to learn how to use Git and GitHub.
 
 ## Getting Started
 
@@ -12,4 +12,4 @@ This is a practise project to learn how to use Git and GitHub.
 
 ## Contributing
 
-Feel free to open issues and pull requets.
+Feel free to open issues and pull requests.
